@@ -1,0 +1,1 @@
+Formulaire configuré avec Formspree : https://formspree.io/f/xoewpkey. Vérifier les notifications et le destinataire dans Formspree avec un adulte responsable. Tester une demande fictive avant publication. Compléter les informations du responsable, les durées de conservation et l’hébergement dans les documents légaux. Site non publié.
